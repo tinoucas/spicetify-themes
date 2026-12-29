@@ -30,10 +30,9 @@ TOPBAR
   border-radius: 8px;
 }
 
-/* smooth topbar background colour */
+/* solid topbar background, so scrolled content doesn't show through (spotify fades it in on scroll) */
 .main-topBar-background {
-  background-image: linear-gradient(var(--spice-main) 5%, 75%, transparent);
-  background-color: unset !important;
+  background-color: var(--spice-main) !important;
 }
 .main-topBar-overlay {
   background-color: var(--spice-main);
