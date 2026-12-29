@@ -244,10 +244,6 @@ PLAYBACK BAR
   width: 100%;
 }
 
-.main-nowPlayingBar-nowPlayingBar:nth-last-child(2) .playback-bar {
-  bottom: 107px;
-}
-
 .player-controls__buttons {
   transform: translateY(3px);
   align-items: center;
